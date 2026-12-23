@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ex13 - jQuery 應用 Q&A</title>
+  <link rel="stylesheet" href="https://w3schools.com">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <style>
+    body { background-color: #f4f6f9; font-family: "Microsoft JhengHei", sans-serif; }
+    .question-box { cursor: pointer; font-size: 18px; font-weight: bold; margin-bottom: 0; }
+    .answer-box { display: none; font-size: 16px; margin-top: 0; padding: 16px 24px; }
+  </style>
+  <script>
+    $(document).ready(function(){
+      $("#q1").click(function(){ $("#a1").slideToggle("slow"); });
+      $("#q2").click(function(){ $("#a2").slideToggle("slow"); });
+      $("#q3").click(function(){ $("#a3").slideToggle("slow"); });
+    });
+  </script>
+</head>
+<body>
+
+  <!-- 網頁標題橫幅 -->
+  <header class="w3-container w3-teal w3-center w3-padding-24">
+    <h1>雲林精選好物｜顧客常見問題 Q&A</h1>
+    <p>點擊下方問題標題，即可展開或收合詳細解答</p>
+  </header>
+
+  <!-- Q&A 主內容區 -->
+  <main class="w3-content w3-padding-32" style="max-width:800px">
+
+    <!-- 第 1 題 -->
+    <div id="q1" class="w3-panel w3-pale-blue w3-leftbar w3-border-blue w3-padding-16 question-box">
+      Q1：請問下單後大約多久可以收到商品？ ▼
+    </div>
+    <div id="a1" class="w3-panel w3-sand w3-leftbar w3-border-amber answer-box">
+      <p><span style="font-size:24px;">&#10077;</span> 確認付款完成後，現貨商品將於 1～2 個工作天內由雲林產地新鮮寄出，宅配約隔日送達。</p>
+    </div>
+
+    <!-- 第 2 題 -->
+    <div id="q2" class="w3-panel w3-pale-blue w3-leftbar w3-border-blue w3-padding-16 question-box">
+      Q2：古坑咖啡豆與黑豆蔭油該如何保存？ ▼
+    </div>
+    <div id="a2" class="w3-panel w3-light-grey w3-border w3-round-large answer-box">
+      <p><b>保存建議：</b>咖啡豆請置於陰涼乾燥處並密封保存；手工黑豆蔭油開封後請務必放入冰箱冷藏，以維持最佳風味。</p>
+    </div>
+
+    <!-- 第 3 題 -->
+    <div id="q3" class="w3-panel w3-pale-blue w3-leftbar w3-border-blue w3-padding-16 question-box">
+      Q3：請問有提供禮盒包裝服務嗎？（含圖片說明） ▼
+    </div>
+    <div id="a3" class="w3-panel w3-pale-green w3-bottombar w3-border-green answer-box">
+      <p>有的！我們提供免費精美提袋與禮盒包裝，適合年節送禮：</p>
+      <img src="https://w3schools.com" alt="斗六老欉文旦柚禮盒" class="w3-image w3-round" style="max-width:280px;">
+    	  <img class="product-img" src="image/wentan pomelo.jpg" alt="斗六老欉文旦柚禮盒">   
+   </div>
+
+  </main>
+
+  <!-- 頁尾：姓名與學號 -->
+  <footer class="w3-container w3-dark-grey w3-center w3-padding-16">
+    <p>學號：4B22C001 ｜ 姓名：董育任 ｜ 作業十三 jQuery Q&A</p>
+  </footer>
+
+</body>
+</html>
